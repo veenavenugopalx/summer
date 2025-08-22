@@ -1,0 +1,235 @@
+<!DOCTYPE html>  
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summer Sunshine</title>
+  <!-- css links -->
+  <link rel="stylesheet" href="style.css">
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lobster&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Pinyon+Script&family=Sacramento&display=swap" rel="stylesheet">
+  <!-- bootstrap link -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- aos animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body>
+<script>AOS.init();</script>
+
+<!-- navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">EVERYTHING YOU NEED</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">GALLERY</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">SHOP</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">BLOG</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Shop Modal -->
+<div class="modal fade" id="shopModal" tabindex="-1" aria-labelledby="shopModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="shopModalLabel">Shop Details</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="Enter your name">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Address</label>
+            <textarea class="form-control" rows="3" placeholder="Enter your address"></textarea>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" placeholder="Enter phone number">
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Submit</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- title -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- left image -->
+      <div class="col-2 d-none d-md-block">
+        <img src="./images/img1.png" alt="Left Image" class="img-fluid">
+      </div>
+      <!-- title text -->
+      <div class="col-8 text-center">
+        <h1><span class="first">Summer<br></span>
+          <span class="second">SUNSHINE</span></h1>
+        <div class="im">
+          <p>Just for you ♡</p>
+        </div>
+        <!-- Button now opens modal -->
+        <a href="#" class="btn-shop" data-bs-toggle="modal" data-bs-target="#shopModal">Shop Now</a>
+      </div>
+      <!-- right image -->
+      <div class="col-2 d-none d-md-block">
+        <img src="./images/img2.png" alt="Right Image" class="img-fluid">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- features -->
+<section class="features container my-5">
+  <div data-aos="fade-right" class="row text-center g-4">
+    <div class="col-md-3"><div class="card new">NEW</div></div>
+    <div class="col-md-3"><div class="card best">Best Sellers</div></div>
+    <div class="col-md-3"><div class="card sale">Sale</div></div>
+    <div class="col-md-3"><div class="card gift">Gift Ideas</div></div>
+  </div>
+</section>
+
+<!-- subscribe -->
+<section class="subscribe container">
+  <h2>SUBSCRIBE</h2>
+  <div class="im2">
+  <p>We send cute emails </p>
+  </div>
+  <div class="d-flex justify-content-center">
+    <input type="email" placeholder="Enter your email">
+    <button>Subscribe</button>
+  </div>
+</section>
+
+<!-- shop -->
+ <section class="container my-5">
+  <div class="row">
+    <div data-aos="fade-down-right" class="col-md-3 shop-item">
+      <img src="https://i.etsystatic.com/23714563/r/il/f83661/4978657280/il_570xN.4978657280_s43q.jpg" alt="Vase">
+      <h5>Glass</h5>
+      <p>500 INR</p>
+    </div>
+    <div data-aos="fade-down-right" class="col-md-3 shop-item">
+      <img src="https://storage.googleapis.com/loveable.appspot.com/medium_Butterfly_Lip_Gloss_872be997f6/medium_Butterfly_Lip_Gloss_872be997f6.webp" alt="Teacup">
+      <h5>Bulbs</h5>
+      <p>300 INR</p>
+    </div>
+    <div data-aos="fade-down-left" class="col-md-3 shop-item">
+      <img src="https://thumbs.dreamstime.com/b/d-rendered-image-depicts-minimalist-scene-featuring-vintage-style-camera-blank-polaroid-frame-against-solid-pastel-pink-390708506.jpg" alt="Camera">
+      <h5>Camera</h5>
+      <p>1,200 INR</p>
+    </div>
+    <div data-aos="fade-down-left"class="col-md-3 shop-item">
+      <img src="https://m.media-amazon.com/images/I/51rAkVQvxJL.jpg" alt="Illustration">
+      <h5>Rings</h5>
+      <p>1,700 INR</p>
+    </div>
+    <div data-aos="fade-down-right"class="col-md-3 shop-item">
+      <img src="https://ushashriram.in/cdn/shop/files/61HJBG_AnsL_3aabfde8-fb7c-4921-a545-92c9842342b8_1200x.jpg?v=1721916967" alt="Vase">
+      <h5>Plant</h5>
+      <p>500 INR</p>
+    </div>
+    <div data-aos="fade-down-right"class="col-md-3 shop-item">
+      <img src="https://cdn.shopify.com/s/files/1/0303/0017/6443/files/mini_printer_2048x2048.jpg?v=1628539040" alt="Teacup">
+      <h5>Printer</h5>
+      <p>300 INR</p>
+    </div>
+    <div data-aos="fade-down-left"class="col-md-3 shop-item">
+      <img src="https://cdn.shopify.com/s/files/1/0303/0017/6443/files/pens_2048x2048.jpg?v=1628538867" alt="Camera">
+      <h5>Pencils</h5>
+      <p>120 INR</p>
+    </div>
+    <div data-aos="fade-down-left" class="col-md-3 shop-item">
+      <img src="https://images.squarespace-cdn.com/content/v1/575ef1b97da24fd757acb056/f0b27b2b-b3af-49e5-8ddd-12703401ce6c/813fI5GLpXL._AC_SL1500_.jpg" alt="Illustration">
+      <h5>Notebooks</h5>
+      <p>200 INR</p>
+    </div>
+  </div>
+</section>
+
+ <!-- descrip -->
+
+<section class="story container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-7">
+      <h2>A place where you can shop pretty things!</h2>
+      <p>Welcome to <span class="font">Summer Sunshine</span>, a little corner of joy where every item is chosen to make your day brighter. We believe that the prettiest things don’t just look lovely, they spark happiness, add charm to everyday moments, and make perfect little gifts for yourself or someone special.</p>
+      <p>
+        From delicate home décor to sweet stationery, thoughtful gifts, and whimsical finds, our collection is all about celebrating the beauty in small details. Whether you’re hunting for something to brighten your space, a heartfelt present, or simply a treat to bring a smile, you’ll find it here.
+      </p>
+      <p>
+        Every piece in our collection is chosen with love: soft pastel home décor, dreamy stationery, dainty accessories, and thoughtful gifts that make hearts smile. We’re inspired by the idea that beauty is not just something to look at it’s something you can feel, hold, and share with others.
+      </p>
+      
+      <p>Because life feels better when it’s sprinkled with pretty things!</p>
+    </div>
+    <div data-aos="zoom-out" class="col-md-5 text-center">
+      <img src="https://malenapermentier.com/wp-content/uploads/2021/12/cute-pink-aesthetic-collage-kit-1024x1012.jpg" alt="Childhood memories" class="img-fluid rounded shadow">
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer class="footer mt-5 py-4">
+  <div class="container">
+    <div class="row">
+      <!-- first column -->
+      <div class="col-md-4 mb-3">
+        <ul class="list-unstyled">
+          <li><a href="#">Start here</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <!-- second column -->
+      <div class="col-md-4 mb-3">
+        <ul class="list-unstyled">
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Projects</a></li>
+        </ul>
+      </div>
+      <!-- third column -->
+      <div class="col-md-4 mb-3 text-md-end">
+        <p><a href="mailto:info@hautemona.com">info@summersunshine.com</a></p>
+        <div class="social-icons">
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-tiktok"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- bottom brand -->
+    <div class="row mt-4">
+      <div class="col text-center">
+        <h5 class="brand-name">SUMMER SUNSHINE</h5>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
